@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop All Collections | New Rockey Fashion</title>
+    <meta name="description" content="Shop the latest premium clothing at New Rockey Fashion. Browse our complete collection of men's and women's apparel.">
+    <meta name="keywords" content="shop clothing, buy fashion online, premium shirts, trendy dresses, New Rockey Fashion boutique">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://newrockeyfashion.com/shop.html">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://newrockeyfashion.com/shop.html">
+    <meta property="og:title" content="Shop All Collections | New Rockey Fashion">
+    <meta property="og:description" content="Shop the latest premium clothing at New Rockey Fashion. Premium style for everyone.">
+    <meta property="og:image" content="https://newrockeyfashion.com/images/logo.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://newrockeyfashion.com/shop.html">
+    <meta property="twitter:title" content="Shop All Collections | New Rockey Fashion">
+    <meta property="twitter:description" content="Shop the latest premium clothing at New Rockey Fashion.">
+    <meta property="twitter:image" content="https://newrockeyfashion.com/images/logo.png">
+
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="images/logo.png">
+    <style>
+        .shop-header {
+            padding: 8rem 5% 3rem;
+            background-color: var(--bg-light);
+            text-align: center;
+        }
+        
+        .shop-header h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .shop-header h1 span {
+            color: var(--primary-color);
+            font-style: italic;
+        }
+
+        .shop-filters {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            margin-bottom: 3rem;
+            flex-wrap: wrap;
+        }
+
+        .filter-btn {
+            background: var(--white);
+            border: 1px solid #ddd;
+            padding: 0.6rem 1.5rem;
+            border-radius: 30px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .filter-btn:hover, .filter-btn.active {
+            background: var(--primary-color);
+            color: var(--white);
+            border-color: var(--primary-color);
+        }
+
+        .shop-controls {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1400px;
+            margin: 0 auto 2rem;
+            padding: 0 5%;
+        }
+
+        .results-count {
+            color: var(--text-light);
+            font-size: 0.9rem;
+        }
+
+        .sort-select {
+            padding: 0.5rem 1rem;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-family: var(--font-sans);
+            outline: none;
+        }
+
+        .product-list {
+            padding: 0 5% 5rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav id="navbar" class="scrolled">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="images/logo.png" alt="New Rockey Fashion" style="max-height: 60px;">
+            </a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="collections.html">Collections</a>
+                <a href="trending.html">Trending</a>
+                <a href="about.html">About</a>
+            </div>
+            <div class="nav-actions">
+                <button class="icon-btn" aria-label="Search">🔍</button>
+                <button class="icon-btn" aria-label="Cart">🛍️ <span class="badge">2</span></button>
+                <button class="mobile-menu-btn" id="mobile-menu-btn">☰</button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <header class="shop-header">
+            <h1>Our <span>Showroom</span></h1>
+            <p>Elevate your wardrobe with our premium selection.</p>
+        </header>
+
+        <section class="shop-content">
+            <div class="shop-filters">
+                <button class="filter-btn active">All Products</button>
+                <button class="filter-btn">Men's Wear</button>
+                <button class="filter-btn">Women's Wear</button>
+                <button class="filter-btn">New Arrivals</button>
+                <button class="filter-btn">Sale</button>
+            </div>
+
+            <div class="shop-controls">
+                <span class="results-count">Showing 1-8 of 24 results</span>
+                <select class="sort-select">
+                    <option>Default Sorting</option>
+                    <option>Price: Low to High</option>
+                    <option>Price: High to Low</option>
+                    <option>Newest First</option>
+                </select>
+            </div>
+
+            <div class="product-list product-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-img-box">
+                        <div class="prod-placeholder p1"></div>
+                        <div class="product-actions">
+                            <button class="action-btn">❤️</button>
+                            <button class="action-btn">🛒</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Men's Apparel</span>
+                        <h4 class="product-title">Sunrise Orange Hoodie</h4>
+                        <p class="product-price">$65.00</p>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-img-box">
+                        <span class="sale-badge">Sale</span>
+                        <div class="prod-placeholder p2"></div>
+                        <div class="product-actions">
+                            <button class="action-btn">❤️</button>
+                            <button class="action-btn">🛒</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Women's Wear</span>
+                        <h4 class="product-title">Sunset Flowy Dress</h4>
+                        <p class="product-price"><span class="old-price">$120.00</span> $89.00</p>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-img-box">
+                        <div class="prod-placeholder p3"></div>
+                        <div class="product-actions">
+                            <button class="action-btn">❤️</button>
+                            <button class="action-btn">🛒</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Men's Formal</span>
+                        <h4 class="product-title">Classic Midnight Suit</h4>
+                        <p class="product-price">$240.00</p>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <div class="product-img-box">
+                        <div class="prod-placeholder p4"></div>
+                        <div class="product-actions">
+                            <button class="action-btn">❤️</button>
+                            <button class="action-btn">🛒</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Footwear</span>
+                        <h4 class="product-title">Urban Leather Boots</h4>
+                        <p class="product-price">$110.00</p>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="product-card">
+                    <div class="product-img-box">
+                        <div class="prod-placeholder" style="background-image: url('https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80')"></div>
+                        <div class="product-actions">
+                            <button class="action-btn">❤️</button>
+                            <button class="action-btn">🛒</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Women's Wear</span>
+                        <h4 class="product-title">Elegant Evening Blouse</h4>
+                        <p class="product-price">$55.00</p>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="product-card">
+                    <div class="product-img-box">
+                        <span class="sale-badge">New</span>
+                        <div class="prod-placeholder" style="background-image: url('https://images.unsplash.com/photo-1618354691373-d851c5c3a990?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80')"></div>
+                        <div class="product-actions">
+                            <button class="action-btn">❤️</button>
+                            <button class="action-btn">🛒</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Men's Apparel</span>
+                        <h4 class="product-title">Tech-Core Black Tee</h4>
+                        <p class="product-price">$35.00</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="footer-logo">
+                    <img src="images/logo.png" alt="New Rockey Family Showroom" style="max-height: 80px; margin-bottom: 1.5rem;">
+                </a>
+                <p>Curating premium fashion styles for the modern aesthetic. Dress up and stand out.</p>
+                <div class="social-links">
+                    <a href="#">Fb</a>
+                    <a href="#">Ig</a>
+                    <a href="#">Tw</a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <a href="about.html">About Us</a>
+                <a href="#">Contact</a>
+                <a href="#">Careers</a>
+            </div>
+            <div class="footer-links">
+                <h4>Customer Service</h4>
+                <a href="#">FAQ</a>
+                <a href="#">Shipping & Returns</a>
+                <a href="#">Size Guide</a>
+            </div>
+            <div class="footer-newsletter">
+                <h4>Newsletter</h4>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Your email" required>
+                    <button type="submit" class="btn btn-primary compact">Join</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 New Rockey Fashion. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
